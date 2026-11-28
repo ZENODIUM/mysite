@@ -1,8 +1,17 @@
 {
-  "updated_at": "2026-11-27T20:55:00Z",
+  "updated_at": "2026-11-28T19:45:41Z",
   "github_user": "ZENODIUM",
   "youtube_channel": "https://www.youtube.com/@artificialintelligencedotdaily",
   "repos": [
+    {
+      "name": "EcoRoots",
+      "description": "",
+      "url": "https://github.com/ZENODIUM/EcoRoots",
+      "language": "Python",
+      "stars": 1,
+      "updated_at": "2026-11-28T12:47:43Z",
+      "image": "https://opengraph.githubassets.com/1/ZENODIUM/EcoRoots"
+    },
     {
       "name": "mysite",
       "description": "My personal portfolio",
@@ -29,15 +38,6 @@
       "stars": 0,
       "updated_at": "2026-11-08T18:20:21Z",
       "image": "https://opengraph.githubassets.com/1/ZENODIUM/ethnoharvest-deploy"
-    },
-    {
-      "name": "EcoRoots",
-      "description": "",
-      "url": "https://github.com/ZENODIUM/EcoRoots",
-      "language": "Python",
-      "stars": 0,
-      "updated_at": "2026-11-08T12:04:20Z",
-      "image": "https://opengraph.githubassets.com/1/ZENODIUM/EcoRoots"
     },
     {
       "name": "LookWeave",
