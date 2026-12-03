@@ -1,8 +1,17 @@
 {
-  "updated_at": "2026-12-02T10:28:25Z",
+  "updated_at": "2026-12-03T14:48:29Z",
   "github_user": "ZENODIUM",
   "youtube_channel": "https://www.youtube.com/@artificialintelligencedotdaily",
   "repos": [
+    {
+      "name": "tamil-josiyam",
+      "description": "Tamil astrology made simple: horoscope, marriage match and panchangam from real sky positions, explained in English and Tamil",
+      "url": "https://github.com/ZENODIUM/tamil-josiyam",
+      "language": "Python",
+      "stars": 0,
+      "updated_at": "2026-12-02T14:42:04Z",
+      "image": "https://opengraph.githubassets.com/1/ZENODIUM/tamil-josiyam"
+    },
     {
       "name": "EcoRoots",
       "description": "",
@@ -101,15 +110,6 @@
       "stars": 0,
       "updated_at": "2026-10-10T19:22:38Z",
       "image": "https://opengraph.githubassets.com/1/ZENODIUM/Global-Impact-Trace"
-    },
-    {
-      "name": "NorthStar---Pharma-Compliance-OS",
-      "description": "",
-      "url": "https://github.com/ZENODIUM/NorthStar---Pharma-Compliance-OS",
-      "language": "JavaScript",
-      "stars": 0,
-      "updated_at": "2026-09-25T18:49:29Z",
-      "image": "https://opengraph.githubassets.com/1/ZENODIUM/NorthStar---Pharma-Compliance-OS"
     }
   ],
   "videos": [
